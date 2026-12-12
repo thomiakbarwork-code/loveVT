@@ -82,7 +82,7 @@ export const CHAPTERS = [
       { id: 'lamaran-3', src: '/assets/lamaran/DSCF0552.JPG', caption: 'Momen berharga saat dua keluarga dipertemukan' },
       { id: 'lamaran-4', src: '/assets/lamaran/DSCF1202.JPG', caption: 'Senyum bahagia di hari lamaran' },
       { id: 'lamaran-5', src: '/assets/lamaran/IMG_0106.JPG', caption: 'Momen Persiapan Menuju hari-H' },
-      { id: 'lamaran-6', src: '/assets/lamaran/IMG_0152.JPG', caption: 'Kita Siap' },
+      { id: 'lamaran-6', src: '/assets/lamaran/IMG_0152.JPG', caption: 'Prewed Preparation :)' },
       { id: 'lamaran-7', src: '/assets/lamaran/IMG_0161.JPG', caption: 'Cannot Wait For that momment' },
       { id: 'lamaran-8', src: '/assets/lamaran/IMG_20231021_221107_765.webp', caption: 'Enjoy the Moment' },
       { id: 'lamaran-9', src: '/assets/lamaran/Maestro-4702.jpg', caption: 'The Moment we Love' },
